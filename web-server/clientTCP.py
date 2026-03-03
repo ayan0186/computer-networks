@@ -13,6 +13,6 @@ clientSocket.sendall(request.encode())
 
 response = clientSocket.recv(1096)
 
-print(response.decode())
+print(f"Response from server: {response.decode()}")
 
 clientSocket.close() 

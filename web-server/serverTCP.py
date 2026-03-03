@@ -2,7 +2,7 @@ from socket import *
 
 #create socket and bind
 serverPort = 12000 
-serverSocket = socket(AF_INET, SOCK_STREAM)
+serverSocket = socket(AF_INET, SOCK_STREAM) 
 serverSocket.bind(('', serverPort))
 serverSocket.listen(1)
 print('The server is ready to recieve')
@@ -26,5 +26,6 @@ while True:
         response = 'HTTP/1.1 404 NOT FOUND\r\n\r\nFILE NOT FOUND'
 
 
+    print(f"Request for {filename} from {addr}")
     connectionSocket.send(response.encode())
     connectionSocket.close() 
