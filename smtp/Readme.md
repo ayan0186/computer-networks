@@ -1,0 +1,1 @@
+# created a smtp socket that sends an email to a recipient 
